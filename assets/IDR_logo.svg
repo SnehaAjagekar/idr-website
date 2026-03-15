@@ -1,0 +1,63 @@
+<svg width="600" height="200" viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .idr-letters { font-family: 'Arial Black', 'Arial', sans-serif; font-weight: 900; fill: #ffffff; }
+      .idr-name    { font-family: 'Arial', sans-serif; font-weight: 400; fill: #cccccc; letter-spacing: 2px; }
+      .idr-tag     { font-family: 'Arial', sans-serif; font-weight: 400; fill: #888888; letter-spacing: 4px; }
+    </style>
+  </defs>
+
+  <!-- === 3D CUBE === -->
+  <!-- Top face (orange) -->
+  <polygon points="60,95 100,75 140,95 100,115" fill="#e86b1a" stroke="#c85a10" stroke-width="0.5"/>
+  <!-- Left face -->
+  <polygon points="60,95 60,155 100,135 100,115" fill="#333333" stroke="#444444" stroke-width="0.5"/>
+  <!-- Right face -->
+  <polygon points="100,115 100,135 140,155 140,95" fill="#222222" stroke="#444444" stroke-width="0.5"/>
+  <!-- Bottom face -->
+  <polygon points="60,155 100,175 140,155 100,135" fill="#2a2a2a" stroke="#444444" stroke-width="0.5"/>
+
+  <!-- Grid lines on top face -->
+  <line x1="73" y1="101" x2="100" y2="88"  stroke="#c85a10" stroke-width="0.8" opacity="0.7"/>
+  <line x1="86" y1="108" x2="100" y2="102" stroke="#c85a10" stroke-width="0.8" opacity="0.7"/>
+  <line x1="114" y1="108" x2="100" y2="102" stroke="#c85a10" stroke-width="0.8" opacity="0.7"/>
+  <line x1="127" y1="101" x2="100" y2="88"  stroke="#c85a10" stroke-width="0.8" opacity="0.7"/>
+  <line x1="80" y1="85"  x2="120" y2="105" stroke="#c85a10" stroke-width="0.8" opacity="0.7"/>
+
+  <!-- Grid lines on left face -->
+  <line x1="60"  y1="115" x2="100" y2="95"  stroke="#555" stroke-width="0.7" opacity="0.5"/>
+  <line x1="60"  y1="135" x2="100" y2="115" stroke="#555" stroke-width="0.7" opacity="0.5"/>
+  <line x1="73"  y1="101" x2="73"  y2="161" stroke="#555" stroke-width="0.7" opacity="0.5"/>
+  <line x1="86"  y1="108" x2="86"  y2="148" stroke="#555" stroke-width="0.7" opacity="0.5"/>
+
+  <!-- Grid lines on right face -->
+  <line x1="100" y1="95"  x2="140" y2="115" stroke="#555" stroke-width="0.7" opacity="0.4"/>
+  <line x1="100" y1="115" x2="140" y2="135" stroke="#555" stroke-width="0.7" opacity="0.4"/>
+  <line x1="114" y1="108" x2="114" y2="148" stroke="#555" stroke-width="0.7" opacity="0.4"/>
+  <line x1="127" y1="101" x2="127" y2="141" stroke="#555" stroke-width="0.7" opacity="0.4"/>
+
+  <!-- Corner accent dots -->
+  <circle cx="100" cy="75"  r="3.5" fill="#e86b1a"/>
+  <circle cx="60"  cy="95"  r="3.5" fill="#e86b1a"/>
+  <circle cx="140" cy="95"  r="3.5" fill="#e86b1a"/>
+  <circle cx="100" cy="115" r="3.5" fill="#e86b1a"/>
+  <circle cx="60"  cy="155" r="3.5" fill="#e86b1a"/>
+  <circle cx="140" cy="155" r="3.5" fill="#e86b1a"/>
+  <circle cx="100" cy="175" r="3.5" fill="#e86b1a"/>
+
+  <!-- Vertical divider -->
+  <line x1="163" y1="68" x2="163" y2="180" stroke="#666666" stroke-width="1.2" opacity="0.5"/>
+
+  <!-- IDR letters -->
+  <text x="180" y="150" class="idr-letters" font-size="76" opacity="0.9">IDR</text>
+
+  <!-- Orange underline -->
+  <rect x="180" y="158" width="144" height="3.5" rx="1.5" fill="#e86b1a"/>
+
+  <!-- Institute of Digital Risk -->
+  <text x="180" y="176" class="idr-name" font-size="13.5">Institute of Digital Risk</text>
+
+  <!-- Tagline -->
+  <text x="180" y="194" class="idr-tag" font-size="9">TRAINING  ·  RESEARCH  ·  GOVERNANCE</text>
+
+</svg>
